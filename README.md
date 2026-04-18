@@ -24,8 +24,8 @@ Built with clean architecture, Provider state management, and dynamic UI.
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="assets/images/screen1.png" width="250"/>
-  <img src="assets/images/screen2.png" width="250"/>
+  <img src="assets/images/screen1.jpeg" width="250"/>
+  <img src="assets/images/screen.jpeg width="250"/>
 </p>
 
 ---
